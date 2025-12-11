@@ -112,5 +112,7 @@ export const resolvers: IResolvers = {
 
       return updateUser;
     },
-  },*/
+  },*/ 
+
+  //Comentario para la pull request
 };
